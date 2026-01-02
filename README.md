@@ -13,18 +13,4 @@ L’objectif principal est de montrer comment utiliser Redux Toolkit pour gérer
 -Appliquer une structure de projet claire et simple
 -Mettre en pratique un scénario réel (location de voitures)
 
--Structure du projet
-src/
-│
-|── store.js            # Configuration du store Redux
-│
-│── features/
-│   └── carsSlice.js
-|   └── clientsSlice.js # Slice Redux des clients
-│
-│── components/
-│   ├── ClientsList.js    # Liste et sélection des clients
-│   └── CarsList.js       # Liste des voitures (louer / retourner)
-│
-│── App.js              # Composant principal
-│── index.js              # Point d’entrée de l’application
+
